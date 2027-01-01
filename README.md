@@ -6,8 +6,8 @@ Browse the data: https://eorscope.github.io/employer-costs/
 Methodology: https://eorscope.com/methodology/
 Calculator: https://eorscope.com/eor-cost-calculator/ (total monthly cost, 1 to 50 employees)
 Country pages: https://eorscope.com/employer-of-record/
-Export date: 2026-11-14
-Source commit: ac9c85e3547b
+Export date: 2027-01-01
+Source commit: e9d93c36da95
 
 **Cost comparison, not legal or tax advice.** Figures are an illustrative model of statutory employer charges; check with a local adviser before hiring.
 
@@ -25,7 +25,7 @@ EOR Scope data and code are also published in these places. Each copy is a snaps
 
 | File | Rows | Content |
 |---|---|---|
-| `country_contributions.csv` | 544 | One row per employer contribution or statutory extra, with rate, base, floor/ceiling, source URL and date |
+| `country_contributions.csv` | 553 | One row per employer contribution or statutory extra, with rate, base, floor/ceiling, source URL and date |
 | `country_summary.csv` | 76 | One row per country: employer cost in % and USD per month at the example salary |
 | `country_assumptions.csv` | 108 | One row per declared assumption: the case each country's lines and total are priced for |
 | `datapackage.json` | | Frictionless Data Package descriptor (field types and descriptions) |
@@ -190,4 +190,4 @@ Each country of `country_summary.csv` is printed on one page of eorscope.com, wi
 
 ## Suggested citation
 
-EOR Scope (2026). *EOR Scope: statutory employer costs by country* (export 2026-11-14). EOR Scope, published by Trésor Kaya EI (Les Créavores), France. Licensed under CC BY 4.0. https://eorscope.com/methodology/
+EOR Scope (2027). *EOR Scope: statutory employer costs by country* (export 2027-01-01). EOR Scope, published by Trésor Kaya EI (Les Créavores), France. Licensed under CC BY 4.0. https://eorscope.com/methodology/
